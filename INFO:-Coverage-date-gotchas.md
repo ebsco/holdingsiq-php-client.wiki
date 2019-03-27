@@ -1,3 +1,5 @@
+The rules:
+
 * the list must be sorted descending when adding more than one to a custom title
 * packages only allow one custom coverage date, titles allow more than one
 * coverage dates can't overlap
